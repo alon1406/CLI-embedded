@@ -1,0 +1,14 @@
+# Build output
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.map
+*.list
+
+# STM32CubeIDE workspace / local settings
+.metadata/
+*.launch
